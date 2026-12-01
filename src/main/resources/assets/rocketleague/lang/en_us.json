@@ -1,0 +1,9 @@
+{
+  "entity.rocketleague.rocket_car": "Rocket Car",
+  "key.categories.rocketleague": "Rocket Cars",
+  "key.rocketleague.accelerate": "Accelerate",
+  "key.rocketleague.steer_left": "Steer Left",
+  "key.rocketleague.steer_right": "Steer Right",
+  "key.rocketleague.boost": "Boost",
+  "key.rocketleague.roll": "Air Roll"
+}
